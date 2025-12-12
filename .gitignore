@@ -1,3 +1,4 @@
 # Google App Engine generated folder
 appengine-generated/
 wordpress-media-key.json
+prod-deploy.sh
